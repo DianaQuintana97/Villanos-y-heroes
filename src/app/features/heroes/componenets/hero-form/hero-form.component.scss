@@ -1,0 +1,49 @@
+
+/* hero-new.component.scss - CORREGIDO */
+@use "tailwindcss" as *;
+
+h3 {
+  @apply text-center;
+}
+
+.error {
+  @apply text-red-500 font-bold mb-4;
+  div{
+    @apply leading-4 pb-4 ml-6;
+  }
+}
+
+form {
+  @apply flex flex-col bg-blue-100  p-4;
+
+  .input-group {
+    @apply flex;
+  }
+  
+  .input-group > label {
+    @apply mr-4 px-2 py-0;
+  }
+
+  .input-group > input,.input-group > select {
+    @apply bg-white border border-gray-300 rounded px-3 py-2;
+  }
+
+  label {
+    @apply min-w-[35%] font-bold text-[1.25rem];
+  }
+
+  input,
+  select {
+    @apply min-w-[65%] p-2 mb-4;
+  }
+  
+  button {
+    @apply bg-gray-500 text-white border-none cursor-pointer p-4 rounded;
+    /* CORREGIDO: bg-gray → bg-gray-500 */
+  }
+  
+  fieldset {
+    @apply border-none;
+  }
+}
+

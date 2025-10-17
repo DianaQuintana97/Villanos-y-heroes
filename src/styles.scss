@@ -1,1 +1,28 @@
 /* You can add global styles to this file, and also import other style files */
+/* src/styles.scss - CORREGIDO */
+@use "tailwindcss" as *;
+
+/* O si lo anterior no funciona, usa: */
+//@import "tailwindcss" as *;
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn{
+    @apply no-underline bg-gray-100 border text-black font-medium py-1 px-2 rounded hover:bg-gray-300 disabled:opacity-50 disabled:cursor-not-allowed ;
+    @apply text-gray-800 font-bold text-base font-sans leading-4;
+    @apply w-6 py-0.5 px-1.5;
+    border-top-color: #CCCCCC;
+    border-right-color: #333333;
+    border-bottom-color: #333333;
+    border-left-color: #CCCCCC;
+}
+
+.row {
+  @apply flex;
+}
+.column {
+  @apply flex flex-col p-4
+}
+
